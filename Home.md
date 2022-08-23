@@ -2,7 +2,7 @@ Welcome to the Available-Aid wiki!
 
 If you aren't sure where to start, start at the top.
 
-[Cloning the repository](https://github.com/SF-Capstone/Available-Aid/wiki/Cloning_the_repository)
+[Cloning the repository](https://github.com/SF-Capstone/Available-Aid/wiki/Cloning the repository)
 
 [Setting up the development environment](https://github.com/SF-Capstone/Available-Aid/wiki/Setting_up_the_development_environment)
 
