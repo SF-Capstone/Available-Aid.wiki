@@ -61,6 +61,30 @@ Don't forget to `git push` after committing.
 
 # Requesting review
 
+When you are ready for review and wish to merge your changes into `develop`, open the project in GitHub and navigate to the `Pull Requests` tab.
+
+![image](https://user-images.githubusercontent.com/28523480/186284088-15bc208f-126f-44e5-aae4-d45740bac918.png)
+
+Select the `New pull request` button on the right.
+
+![image](https://user-images.githubusercontent.com/28523480/186284286-aeab6f02-f6cd-44f0-9fd3-8e6064294ab2.png)
+
+Be sure to change the `base` to `develop` and change `compare` to the branch you wish to merge.
+
+![image](https://user-images.githubusercontent.com/28523480/186284197-dd09053c-c22f-4cd8-a6fa-bf5d935539d3.png)
+
+GitHub should populate the title and description fields automatically but if it doesn't just fill them out with your branch name and a short description of the changes.
+
+Lastly, don't forget to request a review in the upper right hand corner. You can request multiple if you want.
+
+![image](https://user-images.githubusercontent.com/28523480/186284679-93d1c49d-5f4c-400d-88bb-d6c638cb6137.png)
+
+## Not ready for review yet?
+
+Not ready for review yet but want to open a PR? Not a problem. Just follow the steps above but add the `WIP` label on the right and mark the PR as draft by using the dropdown arrow next to `Create pull request`. Sometime draft PR is not available. In this case, just add the `WIP` label and create the PR as normal.
+
+![image](https://user-images.githubusercontent.com/28523480/186285154-e876761e-7376-4b4f-801a-3a29a39a4695.png)
+
 # Helpful tips
 
 ## Useful Git aliases
