@@ -59,6 +59,34 @@ $ git commit -am "more changes. some features not working"
 ```
 Don't forget to `git push` after committing.
 
+When you are done making changes, make sure your branch has any and all changes made to develop while you were working.
+
+After committing and pushing your final changes and squashing extra commits (see [Squashing commits](#Squashing-commits)), run:
+
+```
+~/Available-Aid
+$ git checkout develop
+
+~/Available-Aid
+$ git pull --rebase --autostash
+
+~/Available-Aid
+$ git checkout story/AAD-001
+
+~/Available-Aid
+$ git rebase -r develop
+```
+
+Resolve conflicts if there are any.
+
+After successfully rebasing, run:
+```
+~/Available-Aid
+$ git push -f
+```
+
+**IMPORTANT:** do **not** run another `git pull --rebase --autostash` before running `git push -f` even if `git status` says you are behind.
+
 # Requesting review
 
 When you are ready for review and wish to merge your changes into `develop`, open the project in GitHub and navigate to the `Pull Requests` tab.
