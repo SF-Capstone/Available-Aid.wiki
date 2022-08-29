@@ -127,4 +127,23 @@ The following Git aliases are helpful but not necessary, especially if you use a
 
 ## Squashing commits
 
+If you have a lot of commits inn your PR (more than 3 or 4) please squash them before rebasing to keep the commit history clean.
+
+If you are unfamiliar with squashing, here is a quick guide.
+
+1. Checkout the develop branch and run `git up` if you have set up the alias or `git pull --rebase --autostash`
+1. Checkout your branch
+1. Run `git ahead develop` if you have set up the alias or `git rev-list develop..HEAD`
+1. Run `git rebase -i HEAD~x` where `x` is the number returned by the previous command
+1. Resolve conflicts if they crop up
+1. In the editor that pops up change all `pick`s to `s` except for the first one
+1. Write and quit that editor
+1. In the next editor comment out all commit messages except the one to keep for the new commit
+1. Write and quit that editor
+1. After successfully rebasing, run `git push -f`
+
+**IMPORTANT:** do **not** run another `git pull --rebase --autostash` before running `git push -f` even if `git status` says you are behind.
+
+
+
 ## Rebasing
