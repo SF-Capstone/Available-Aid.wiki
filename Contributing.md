@@ -133,7 +133,7 @@ If you are unfamiliar with squashing, here is a quick guide.
 
 1. Checkout the develop branch and run `git up` if you have set up the alias or `git pull --rebase --autostash`
 1. Checkout your branch
-1. Run `git ahead develop` if you have set up the alias or `git rev-list develop..HEAD`
+1. Run `git ahead develop` if you have set up the alias or `git rev-list develop..HEAD | wc -l`
 1. Run `git rebase -i HEAD~x` where `x` is the number returned by the previous command
 1. Resolve conflicts if they crop up
 1. In the editor that pops up change all `pick`s to `s` except for the first one
