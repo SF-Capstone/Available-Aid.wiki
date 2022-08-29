@@ -145,5 +145,3 @@ If you are unfamiliar with squashing, here is a quick guide.
 **IMPORTANT:** do **not** run another `git pull --rebase --autostash` before running `git push -f` even if `git status` says you are behind.
 
 
-
-## Rebasing
