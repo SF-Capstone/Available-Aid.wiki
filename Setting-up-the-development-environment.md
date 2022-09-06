@@ -23,6 +23,28 @@ $ composer install
 $ php artisan serve
 ```
 
+### Credentials
+To be able to build and run the project you will need to add a few untracked files from the Shared Google Drive. All credential files can be found in the `Creds` folder.
+
+#### `.env`
+In the top level directory of the project, create a new file called `.env` (the leading `.` is important) and paste in the text from the `env` file in the `Creds` folder.
+
+#### `serviceCredentials.json`
+Download the `serviceCredentials.json` from the `Creds` folder.
+
+From the top level directory of the project, navigate to `storage\app` and copy or move the `serviceCredentials.json` to this directory.
+
+### `cacert.pem`
+Download the `cacert.pem` from the `Creds` folder.
+
+Place this file in the following location:
+`<php install location>\extras\ssl`
+
+Make sure to replace `<php install location>` with the full path to your install. If you used the instructions above to install PHP then it will likely be located at `C:\PHP`
+
+Afterwards, modify your `php.ini` file to include `curl.cainfo = "<php install location>\extras\ssl\cacert.pem"` after the `[PHP]` tag. Again, remember to replace `<php install location>` with the full path to your install.
+
+
 ## macOS
 
 To set up a laravel environment on macOS you will need to install php and composer.
