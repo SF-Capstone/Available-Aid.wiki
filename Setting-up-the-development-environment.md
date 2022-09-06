@@ -26,15 +26,15 @@ $ php artisan serve
 ### Credentials
 To be able to build and run the project you will need to add a few untracked files from the Shared Google Drive. All credential files can be found in the `Creds` folder.
 
-#### `.env`
+#### Setting up `.env`
 In the top level directory of the project, create a new file called `.env` (the leading `.` is important) and paste in the text from the `env` file in the `Creds` folder.
 
-#### `serviceCredentials.json`
+#### Setting up `serviceCredentials.json`
 Download the `serviceCredentials.json` from the `Creds` folder.
 
 From the top level directory of the project, navigate to `storage\app` and copy or move the `serviceCredentials.json` to this directory.
 
-### `cacert.pem`
+#### Setting up `cacert.pem`
 Download the `cacert.pem` from the `Creds` folder.
 
 Place this file in the following location:
