@@ -1,6 +1,27 @@
 # Manually (most common method)
 
 ## Windows
+To set up a laravel environment on Windows you will need to install php and composer.
+1. [php](https://docs.microsoft.com/en-us/iis/application-frameworks/install-and-configure-php-on-iis/install-and-configure-php)
+1. [composer](https://getcomposer.org/download/)
+
+Make sure you have [cloned the repo](<https://github.com/SF-Capstone/Available-Aid/wiki/Cloning the repository>) and navigate to the top level directory.
+
+In a terminal, run:
+```
+~/Available-Aid
+$ php -v
+```
+
+To check that php is installed correctly. Then, run:
+
+```
+~/Available-Aid
+$ composer install
+
+~/Available-Aid
+$ php artisan serve
+```
 
 ## macOS
 
