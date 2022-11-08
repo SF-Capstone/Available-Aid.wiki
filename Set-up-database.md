@@ -25,7 +25,7 @@ You will also need to ensure that the mongodb extension is enabled in your php.i
 
 The path maybe  /usr/local/etc/php/7.4(this is your php version)/php.ini
 
-# Step 6-Download Jenssegers Library to make connections with MongoDB
+# Step 3-Download Jenssegers Library to make connections with MongoDB
 
 
 ~/Available-Aid
