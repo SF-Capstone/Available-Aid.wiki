@@ -29,4 +29,6 @@ The path maybe  /usr/local/etc/php/7.4(this is your php version)/php.ini
 
 
 ~/Available-Aid
+
+
 $composer require jenssegers/mongodb --ignore-platform-reqs
