@@ -2,6 +2,7 @@
 ***
 
 ### Go to http://54.68.7.174/ (To be replaced by the domain name)
+***
 
 ### Click on search
 ***
