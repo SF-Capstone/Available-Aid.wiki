@@ -1,6 +1,7 @@
 Go to http://54.68.7.174/ (To be replaced by the domain name)
 
-Click on search
+### Click on search
+> 
 ![Main Page](https://drive.google.com/file/d/1oc1n3L1gcTSz5qYcQ9X4AU8fvQleuEDb/view?usp=share_link)
 
 Define your search criteria and click continue 
