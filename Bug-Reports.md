@@ -5,7 +5,7 @@
 Please use below given guide to report bugs.
 
 
-Basics
+# Basics
 ***
 
 To report a bug please define.
