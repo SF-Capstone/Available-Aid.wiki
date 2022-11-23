@@ -12,24 +12,24 @@
 ### Define your search criteria and click continue 
 ***
 
-![Search Criteria](https://drive.google.com/file/d/13RJOkUqf0XDAOeCKjPo-pkCgbPQikM_a/view?usp=share_link)
+![Search Criteria](https://github.com/Sam-sarwary/imagesForCapstone/blob/main/Slide1.png)
 
 ### Select a shelter from the list
 ***
 
-![Select a Shelter](https://drive.google.com/file/d/13RJOkUqf0XDAOeCKjPo-pkCgbPQikM_a/view?usp=share_link)
+![Select a Shelter](https://github.com/Sam-sarwary/imagesForCapstone/blob/main/Slide2.png)
 
 ### Get direction to shelter
 ***
 
-![Direction to Shelter](https://drive.google.com/file/d/1IyRTkZPGNcCOtqNZ3ua9b8bkIoMqtgm-/view?usp=share_link)
+![Direction to Shelter](https://github.com/Sam-sarwary/imagesForCapstone/blob/main/Slide3.png)
 
 ### Enter your location 
 ***
 
-![Enter location on map](https://drive.google.com/file/d/1WaGXrrAXOqSGriAZtBEojIe9-in3xZho/view?usp=share_link)
+![Enter location on map](https://github.com/Sam-sarwary/imagesForCapstone/blob/main/Slide4.png)
 
 ### Navigate to shelter
 ***
 
-![Navigate to shelter](https://drive.google.com/file/d/1aVvc431bGAQndtJOXJF2BSq51ZX6npY2/view?usp=share_link)
+![Navigate to shelter](https://github.com/Sam-sarwary/imagesForCapstone/blob/main/Slide5.png)
