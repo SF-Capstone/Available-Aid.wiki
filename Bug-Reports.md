@@ -1,4 +1,4 @@
-# Writing Bug Reports
+# Writing Bug Report
 
 ***
 
