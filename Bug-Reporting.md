@@ -39,7 +39,7 @@ Was the bug there at first run, or it start showing after you changed something?
 # What you expected to happen?
 ***
 
-Sometimes what seems like a problem is actually how it is designed rather than as expected. So, Please briefly what you were expecting and what you got.
+Sometimes what seems like a problem is actually how it is designed rather than what is expected. So, Please briefly what you were expecting and what you got.
 
 # Additional Information
 ***
