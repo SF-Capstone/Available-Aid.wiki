@@ -1,37 +1,36 @@
-#+BEGIN_QUOTE
 .
 ├── app
-│   ├── Console
-│   ├── Exceptions
-│   ├── Http
-│   ├── Models
-│   └── Providers
+│   ├── Console
+│   ├── Exceptions
+│   ├── Http
+│   ├── Models
+│   └── Providers
 ├── bootstrap
-│   └── cache
+│   └── cache
 ├── config
 ├── database
-│   ├── factories
-│   ├── migrations
-│   └── seeders
+│   ├── factories
+│   ├── migrations
+│   └── seeders
 ├── lang
-│   └── en
+│   └── en
 ├── public
-│   ├── css
-│   ├── images
-│   └── js
+│   ├── css
+│   ├── images
+│   └── js
 ├── resources
-│   ├── css
-│   ├── js
-│   ├── sass
-│   └── views
+│   ├── css
+│   ├── js
+│   ├── sass
+│   └── views
 ├── routes
 ├── storage
-│   ├── app
-│   ├── framework
-│   └── logs
+│   ├── app
+│   ├── framework
+│   └── logs
 ├── tests
-│   ├── Feature
-│   └── Unit
+│   ├── Feature
+│   └── Unit
 └── vendor
     ├── bin
     ├── brick
@@ -74,4 +73,4 @@
     ├── vlucas
     ├── voku
     └── webmozart
-#+END_QUOTE
+
