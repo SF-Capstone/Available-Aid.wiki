@@ -1,47 +1,40 @@
-# Writing Bug Report
+# Writing Bug Reports
 
 ***
 
 Please use below given guide to report bugs.
 
 
-# Basics
+## Basics
 ***
 
 To report a bug please define.
-1. Where is the bug?
-2. What you did?
-3. What Happened?
-4. What you expected to happen?
+1. What happened?
+2. What was the bug you found?
+3. Where is the bug?
+4. Very important, please describe in clear steps, how to re-create your bug below:
 
-# Where is the bug
+### What happened?
 ***
 
-Please define where the bug is located (e.g. name of file, function name, variable name). 
+Please include details on what happened before the bug happened (& also during the bug).
 
-# What does the bug look like
+### What was the bug you found?
 ***
 
-Did you get an error message? If so, what was the message? 
-Did you get an unexpected behavior? If so, what was the behavior you were expecting?
+**Did you get an error message?**
+`_If so, what was the message?_`
+
+**Did you get an unexpected behavior?**
+`_If so, what was the behavior you were expecting?_`
 
 
-# What you did
+### Where is the bug?
 ***
 
-Briefly explain what you did and how you encountered the bug? 
+Where does the bug reside in? This or that file or group of files there? A whole folder or dependency? Let us know!
 
-# What happened
-***
-
-Was the bug there at first run, or it start showing after you changed something? If it appeared after a change, please briefly explain what you changed.
-
-# What you expected to happen?
-***
-
-Sometimes what seems like a problem is actually how it is designed rather than what is expected. So, Please briefly what you were expecting and what you got.
-
-# Additional Information
+### Step-by-Step Guide to Re-Create the Bug
 ***
 Please include any additional information that can help to debug the problem such as screenshot, error message, or reference.
 
